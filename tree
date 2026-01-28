@@ -1,0 +1,98 @@
+{
+  "Health and nutrition": {
+    "name": "Health and nutrition",
+    "slug": "health-and-nutrition",
+    "children": {
+      "Human dietary evolution": {
+        "name": "Human dietary evolution",
+        "slug": "human-dietary-evolution",
+        "children": {
+          "Biological changes and anthropological context": {
+            "name": "Biological changes and anthropological context",
+            "slug": "biological-changes-and-anthropological-context",
+            "children": {
+              "Evolutionary changes in gut structure": {
+                "name": "Evolutionary changes in gut structure",
+                "slug": "evolutionary-changes-in-gut-structure",
+                "children": {}
+              },
+              "Levels of meat consumption in hunter-gatherer societies": {
+                "name": "Levels of meat consumption in hunter-gatherer societies",
+                "slug": "levels-of-meat-consumption-in-hunter-gatherer-societies",
+                "children": {}
+              }
+            }
+          },
+          "Continuous dietary evolution": {
+            "name": "Continuous dietary evolution",
+            "slug": "continuous-dietary-evolution",
+            "children": {}
+          }
+        }
+      }
+    }
+  },
+
+  "Is eating meat really bad for you, and bad for the planet?": {
+    "name": "Is eating meat really bad for you, and bad for the planet?",
+    "slug": "is-eating-meat-really-bad-for-you-and-bad-for-the-planet",
+    "children": {}
+  },
+
+  "How should I eat for nutritional health? Animal vs plants?": {
+    "name": "How should I eat for nutritional health? Animal vs plants?",
+    "slug": "how-should-i-eat-for-nutritional-health-animal-vs-plants",
+    "children": {}
+  },
+
+  "How should I eat for planetary health?": {
+    "name": "How should I eat for planetary health?",
+    "slug": "how-should-i-eat-for-planetary-health",
+    "children": {}
+  },
+
+  "Research standards and credible evidence": {
+    "name": "Research standards and credible evidence",
+    "slug": "research-standards-and-credible-evidence",
+    "children": {}
+  },
+
+  "Alternative narratives": {
+    "name": "Alternative narratives",
+    "slug": "alternative-narratives",
+    "children": {
+      "Conflicted parties": {
+        "name": "Conflicted parties",
+        "slug": "conflicted-parties",
+        "children": {
+          "Satellites for disruptive food systems": {
+            "name": "Satellites for disruptive food systems",
+            "slug": "satellites-for-disruptive-food-systems",
+            "children": {}
+          },
+          "Non-scientific papers": {
+            "name": "Non-scientific papers",
+            "slug": "non-scientific-papers",
+            "children": {}
+          },
+          "Corporate influence": {
+            "name": "Corporate influence",
+            "slug": "corporate-influence",
+            "children": {}
+          }
+        }
+      },
+      "Rebuttals": {
+        "name": "Rebuttals",
+        "slug": "rebuttals",
+        "children": {
+          "Discrediting work": {
+            "name": "Discrediting work",
+            "slug": "discrediting-work",
+            "children": {}
+          }
+        }
+      }
+    }
+  }
+}
